@@ -1,0 +1,7 @@
+{
+  "name": "Thumbnail AI Pro",
+  "description": "A powerful AI-driven thumbnail generator that transforms your photos into professional tech and developer-style thumbnails using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
